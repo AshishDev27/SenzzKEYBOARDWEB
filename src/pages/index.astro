@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Phone from '../components/Phone.astro';
 import Icon from '../components/Icon.astro';
+import PlayIcon from '../components/PlayIcon.astro';
 import { SITE, url } from '../site';
 
 // Copy below is taken from the app's own strings (res/values/strings_*.xml) wherever it exists.
@@ -71,7 +72,7 @@ const steps = [
         <h1 class="display">Never overthink a text <span class="accent">again.</span></h1>
         <p class="lede">Senzz is your AI texting copilot, right inside your keyboard. Get replies that fit the chat, polish your drafts and catch fumbles before you hit send.</p>
         <div class="ctas">
-          <a class="btn btn-primary" href={SITE.playUrl} rel="noopener">Get it on Google Play <Icon name="arrow" /></a>
+          <a class="btn btn-primary" href={SITE.playUrl} rel="noopener"><PlayIcon />Get it on Google Play <Icon name="arrow" /></a>
           <a class="btn btn-secondary" href="#features">See how it works</a>
         </div>
         <ul class="facts" aria-label="Highlights">
@@ -228,7 +229,7 @@ const steps = [
         <h2 class="h2">Meet Senzz<span class="accent">.</span></h2>
         <p class="lede">Your AI texting copilot, right inside your keyboard. Android 8.0 and up.</p>
         <div class="ctas">
-          <a class="btn btn-primary" href={SITE.playUrl} rel="noopener">Get it on Google Play <Icon name="arrow" /></a>
+          <a class="btn btn-primary" href={SITE.playUrl} rel="noopener"><PlayIcon />Get it on Google Play <Icon name="arrow" /></a>
           <a class="btn btn-secondary" href={url('/faq')}>Read the FAQ</a>
         </div>
       </div>
