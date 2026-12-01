@@ -128,8 +128,8 @@ a { color: inherit; }
 .btn-primary { background: var(--volt); color: var(--on-volt); }
 .btn-primary:hover { background: #d4f55a; }
 /* Outlined Play Store CTA: inset ring keeps the button size identical to .btn-primary. */
-.btn-play { color: var(--text); box-shadow: inset 0 0 0 1.5px var(--volt); transition: transform 60ms var(--ease), background-color 150ms var(--ease), box-shadow 150ms var(--ease); }
-.btn-play:hover { background: rgb(200 241 53 / 0.08); box-shadow: inset 0 0 0 2px var(--volt), 0 0 18px rgb(200 241 53 / 0.25); }
+.btn-play { color: var(--text); box-shadow: inset 0 0 0 1.5px var(--volt), 0 0 18px rgb(200 241 53 / 0.25); transition: transform 60ms var(--ease), background-color 150ms var(--ease), box-shadow 150ms var(--ease); }
+.btn-play:hover { background: rgb(200 241 53 / 0.08); box-shadow: inset 0 0 0 2px var(--volt), 0 0 22px rgb(200 241 53 / 0.32); }
 .btn-secondary {
   min-height: 48px;
   border-radius: var(--r-button);
